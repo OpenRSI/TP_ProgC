@@ -2,7 +2,7 @@
 #include <string.h>
 
 int main() {
-printf("Bonjour tout l'ISEP !");
+printf("Bonjour le CNAM ! ");
 }
 
 
